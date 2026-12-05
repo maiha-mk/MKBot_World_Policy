@@ -68,7 +68,7 @@
 1. 運営者は、本サービスを通じて取得するユーザー情報およびデータを、別途定めるプライバシーポリシーに従って取り扱います。
 2. ユーザーは、本サービスの利用にあたり、プライバシーポリシーの内容を確認するものとします。
 
-(プライバシーポリシー)[https://github.com/maiha-mk/MKBot_World_Policy/blob/main/privacy.md]
+[プライバシーポリシー](https://github.com/maiha-mk/MKBot_World_Policy/blob/main/privacy.md)
 
 ## 第9条（利用規約の変更）
 
